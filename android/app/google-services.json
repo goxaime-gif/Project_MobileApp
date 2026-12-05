@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "316219329617",
+    "project_id": "zotira-8a2fc",
+    "storage_bucket": "zotira-8a2fc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:316219329617:android:63ba42f5540ab508957c70",
+        "android_client_info": {
+          "package_name": "com.example.firebaseproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBh2XoLXczZN7FU-Vqvfr63SUj8kUvpV0U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
